@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NextGen Solutions | Official Homepage</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+      --text-muted: #64748b;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #1e293b;
+      background-color: #ffffff;
+    }
+
+    /* Top Navigation Bar */
+    .navbar {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .navbar-brand {
+      font-weight: 800;
+      color: var(--primary) !important;
+      letter-spacing: -0.5px;
+    }
+
+    .nav-link {
+      font-weight: 600;
+      color: #475569 !important;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover, .nav-link.active {
+      color: var(--accent) !important;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+      padding: 110px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-badge {
+      background: rgba(255, 255, 255, 0.14);
+      color: #dbeafe;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      display: inline-block;
+      margin-bottom: 18px;
+    }
+
+    /* Cards & Sections */
+    .section-padding {
+      padding: 85px 0;
+    }
+
+    .section-subtitle {
+      color: var(--accent);
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      letter-spacing: 1.5px;
+    }
+
+    .vm-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 36px;
+      height: 100%;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.04);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .vm-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    }
+
+    .icon-box {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    .value-card {
+      border: 1px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 28px;
+      height: 100%;
+      background: #ffffff;
+      transition: border-color 0.25s ease;
+    }
+
+    .value-card:hover {
+      border-color: var(--accent);
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation Bar -->
+  <nav class="navbar navbar-expand-lg sticky-top py-3">
+    <div class="container">
+      <a class="navbar-brand fs-4" href="#home">
+        <i class="fa-solid fa-layer-group text-primary me-2"></i>NextGen<span class="text-primary">.</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#vision-mission">Vision &amp; Mission</a></li>
+          <li class="nav-item"><a class="nav-link" href="#values">Core Values</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-primary px-4 rounded-pill fw-semibold" href="#contact">Get in Touch</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-7">
+          <span class="hero-badge"><i class="fa-solid fa-sparkles me-2"></i>Innovating for Tomorrow</span>
+          <h1 class="display-4 fw-bold mb-3">Empowering Communities Through Smart Digital Solutions</h1>
+          <p class="lead text-light opacity-75 mb-4">
+            We build reliable, accessible, and forward-thinking platforms designed to streamline operations, inspire collaboration, and drive meaningful progress.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#vision-mission" class="btn btn-light text-primary fw-bold px-4 py-3 rounded-pill">
+              Explore Vision &amp; Mission
+            </a>
+            <a href="#services" class="btn btn-outline-light fw-semibold px-4 py-3 rounded-pill">
+              Our Services
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 rounded-4 bg-white bg-opacity-10 border border-light border-opacity-25">
+            <div class="row g-3 text-center">
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-dark bg-opacity-25">
+                  <h3 class="fw-bold mb-0">100%</h3>
+                  <small class="text-light opacity-75">Commitment to Quality</small>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-dark bg-opacity-25">
+                  <h3 class="fw-bold mb-0">24/7</h3>
+                  <small class="text-light opacity-75">System Reliability</small>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-dark bg-opacity-25">
+                  <h3 class="fw-bold mb-0">50+</h3>
+                  <small class="text-light opacity-75">Projects Delivered</small>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded-3 bg-dark bg-opacity-25">
+                  <h3 class="fw-bold mb-0">4.9★</h3>
+                  <small class="text-light opacity-75">Client Satisfaction</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section-padding">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <span class="section-subtitle">Who We Are</span>
+          <h2 class="fw-bold mt-2 mb-3">Bridging Technology and Everyday Needs</h2>
+          <p class="text-secondary mb-3">
+            Founded with a passion for purposeful innovation, our organization focuses on crafting modern systems that simplify complex workflows. Whether serving students, businesses, or local communities, we prioritize clarity, speed, and usability.
+          </p>
+          <p class="text-secondary mb-4">
+            Every solution we create is guided by clear principles—ensuring transparency, continuous improvement, and lasting impact.
+          </p>
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-primary"></i>
+                <span class="fw-semibold">User-Centered Design</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-primary"></i>
+                <span class="fw-semibold">Scalable Architecture</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-primary"></i>
+                <span class="fw-semibold">Data-Driven Decisions</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="d-flex align-items-center gap-2">
+                <i class="fa-solid fa-circle-check text-primary"></i>
+                <span class="fw-semibold">Dedicated Support</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="p-5 rounded-4 bg-light border">
+            <h4 class="fw-bold mb-3"><i class="fa-solid fa-quote-left text-primary me-2"></i>Our Guiding Purpose</h4>
+            <p class="fs-5 text-dark mb-3">
+              "Great technology doesn't complicate life—it creates space for people to focus on what truly matters."
+            </p>
+            <p class="text-muted mb-0">— Leadership &amp; Development Team</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vision & Mission Section -->
+  <section id="vision-mission" class="section-padding bg-light">
+    <div class="container">
+      <div class="text-center max-w-75 mx-auto mb-5">
+        <span class="section-subtitle">Direction &amp; Purpose</span>
+        <h2 class="fw-bold mt-2">Our Vision &amp; Mission</h2>
+        <p class="text-secondary">The core foundation behind every initiative, system, and partnership we build.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Vision Card -->
+        <div class="col-md-6">
+          <div class="vm-card">
+            <div class="icon-box">
+              <i class="fa-solid fa-eye"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Our Vision</h3>
+            <p class="text-secondary fs-6 lh-lg mb-0">
+              To be a trusted leader in digital innovation, recognized for creating inclusive, sustainable, and transformative solutions that empower individuals and organizations to thrive in an ever-evolving world.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mission Card -->
+        <div class="col-md-6">
+          <div class="vm-card">
+            <div class="icon-box">
+              <i class="fa-solid fa-bullseye"></i>
+            </div>
+            <h3 class="fw-bold mb-3">Our Mission</h3>
+            <ul class="text-secondary lh-lg ps-3 mb-0">
+              <li>Deliver accessible, high-quality, and reliable systems tailored to real-world needs.</li>
+              <li>Foster a culture of continuous learning, integrity, and collaborative excellence.</li>
+              <li>Support communities and partners through ethical and forward-thinking technology.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values Section -->
+  <section id="values" class="section-padding">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-subtitle">What Drives Us</span>
+        <h2 class="fw-bold mt-2">Core Values</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="value-card text-center">
+            <div class="icon-box mx-auto"><i class="fa-solid fa-shield-halved"></i></div>
+            <h5 class="fw-bold">Integrity</h5>
+            <p class="text-secondary small mb-0">We uphold honesty, accountability, and transparency in everything we do.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="value-card text-center">
+            <div class="icon-box mx-auto"><i class="fa-solid fa-lightbulb"></i></div>
+            <h5 class="fw-bold">Innovation</h5>
+            <p class="text-secondary small mb-0">We embrace creative problem-solving and modern tools to build better solutions.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="value-card text-center">
+            <div class="icon-box mx-auto"><i class="fa-solid fa-award"></i></div>
+            <h5 class="fw-bold">Excellence</h5>
+            <p class="text-secondary small mb-0">We commit to high standards of craftsmanship, performance, and reliability.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="value-card text-center">
+            <div class="icon-box mx-auto"><i class="fa-solid fa-users"></i></div>
+            <h5 class="fw-bold">Collaboration</h5>
+            <p class="text-secondary small mb-0">We believe meaningful outcomes happen when teams and communities work together.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services / Offerings Section -->
+  <section id="services" class="section-padding bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-subtitle">What We Offer</span>
+        <h2 class="fw-bold mt-2">Key Programs &amp; Services</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="vm-card">
+            <h5 class="fw-bold mb-2"><i class="fa-solid fa-laptop-code text-primary me-2"></i>Web &amp; System Development</h5>
+            <p class="text-secondary small mb-0">Custom management systems, portals, and responsive web applications built for efficiency.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="vm-card">
+            <h5 class="fw-bold mb-2"><i class="fa-solid fa-chart-line text-primary me-2"></i>Process Automation</h5>
+            <p class="text-secondary small mb-0">Digital workflows that reduce manual paperwork, minimize errors, and save valuable time.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="vm-card">
+            <h5 class="fw-bold mb-2"><i class="fa-solid fa-headset text-primary me-2"></i>Training &amp; Consultation</h5>
+            <p class="text-secondary small mb-0">Hands-on onboarding, technical guidance, and continuous support for your entire team.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <footer id="contact" class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4 pb-4 border-bottom border-secondary border-opacity-25">
+        <div class="col-lg-5">
+          <h4 class="text-white fw-bold mb-3">NextGen<span class="text-primary">.</span></h4>
+          <p class="small text-secondary mb-3">
+            Dedicated to delivering reliable digital solutions guided by a clear vision, strong mission, and lasting values.
+          </p>
+        </div>
+        <div class="col-lg-3">
+          <h6 class="text-white fw-bold mb-3">Quick Links</h6>
+          <ul class="list-unstyled small">
+            <li class="mb-2"><a href="#home" class="text-decoration-none text-secondary">Home</a></li>
+            <li class="mb-2"><a href="#about" class="text-decoration-none text-secondary">About Us</a></li>
+            <li class="mb-2"><a href="#vision-mission" class="text-decoration-none text-secondary">Vision &amp; Mission</a></li>
+            <li><a href="#values" class="text-decoration-none text-secondary">Core Values</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h6 class="text-white fw-bold mb-3">Contact Information</h6>
+          <p class="small text-secondary mb-2"><i class="fa-solid fa-location-dot me-2 text-primary"></i>Lipa City, Batangas, Philippines</p>
+          <p class="small text-secondary mb-2"><i class="fa-solid fa-envelope me-2 text-primary"></i>contact@nextgensolutions.ph</p>
+          <p class="small text-secondary mb-0"><i class="fa-solid fa-phone me-2 text-primary"></i>+63 (043) 123-4567</p>
+        </div>
+      </div>
+      <div class="text-center pt-4 small text-secondary">
+        &copy; 2026 NextGen Solutions. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
